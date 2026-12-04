@@ -188,7 +188,27 @@ h1 {
         margin-top: 35px;
     }
 }
+@keyframes glitch {
 
+    0%, 90%, 100% {
+        opacity: 0.10;
+        transform: translate(-50%, -50%) rotate(-12deg);
+    }
+
+    92% {
+        opacity: 0.25;
+        transform: translate(-49%, -51%) rotate(-12deg);
+    }
+
+    94% {
+        opacity: 0.04;
+        transform: translate(-51%, -50%) rotate(-12deg);
+    }
+
+    96% {
+        opacity: 0.16;
+    }
+}
 </style>
 </head>
 
