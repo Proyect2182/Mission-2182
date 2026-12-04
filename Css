@@ -1,0 +1,51 @@
+
+/* ERROR COMO FONDO */
+
+body::before {
+    content: "ERROR";
+
+    position: fixed;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%) rotate(-12deg);
+
+    font-family: Arial, sans-serif;
+    font-size: clamp(100px, 25vw, 280px);
+    font-weight: 900;
+    letter-spacing: 12px;
+
+    color: rgba(150, 15, 15, 0.10);
+
+    white-space: nowrap;
+    pointer-events: none;
+    z-index: 0;
+
+    animation: glitch 5s infinite;
+}
+
+.container {
+    position: relative;
+    z-index: 1;
+}
+
+@keyframes glitch {
+    0%, 90%, 100% {
+        opacity: 0.10;
+        transform: translate(-50%, -50%) rotate(-12deg);
+    }
+
+    92% {
+        opacity: 0.25;
+        transform: translate(-49%, -51%) rotate(-12deg);
+    }
+
+    94% {
+        opacity: 0.04;
+        transform: translate(-51%, -50%) rotate(-12deg);
+    }
+
+    96% {
+        opacity: 0.16;
+    }
+}
